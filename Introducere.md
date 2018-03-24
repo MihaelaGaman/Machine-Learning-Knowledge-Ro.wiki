@@ -29,5 +29,5 @@ Trebuie ținut cont de faptul că datele pe care o să le avem la dispoziție pe
     2.3. **Visualization** - proiectare date din spații cu mai multe dimensiuni în 2D sau 3D.  
 3. **Învățare prin recompensă** - aici lucrurile funcționează un pic diferit, fiind vorba despre o căutare în spațiul soluțiilor (acțiune, stare). La jocuri vom întâlni cel mai frecvent o astfel de abordare când vrem să maximizăm recompensa (scorul).
 
-Deocamdată am primit o introducere destul de pe scurt despre ML și tipurile de învățare delimitate în domeniu. Probabil voi mai adăuga clarificări și informații paginii pe măsură ce mă documentez și găsesc lucruri relevante.
+Deocamdată avem aici o introducere destul de pe scurt despre ML și tipurile de învățare delimitate în domeniu. Probabil voi mai adăuga clarificări și informații paginii pe măsură ce mă documentez și găsesc lucruri relevante.
 Pagina următoare o să ne arate relativ multă matematică și dacă asta nu ne sperie, sau suntem deschiși la noul flux de informații, aș zice că o să reușim să ne prindem până la urmă care e treaba cu ML-ul ăsta :)
